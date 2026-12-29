@@ -1,0 +1,17 @@
+# Tells clangd (the C/C++ language server in Neovim) how to read this project.
+# Run `idf.py build` once so build/compile_commands.json exists.
+CompileFlags:
+  CompilationDatabase: build
+  # GCC/Xtensa-only flags that clang doesn't understand
+  Remove:
+    - -mlongcalls
+    - -mdisable-hardware-atomics
+    - -fno-shrink-wrap
+    - -fstrict-volatile-bitfields
+    - -fno-tree-switch-conversion
+    - -fzero-init-padding-bits=*
+    - -fno-malloc-dce
+    - -march=*
+    - -mabi=*
+Diagnostics:
+  UnusedIncludes: None

@@ -1,0 +1,17 @@
+# Settings for ESP32-S3 N16R8 boards (16 MB flash, 8 MB octal PSRAM).
+# Applied when sdkconfig is first generated. To change: edit here, delete
+# sdkconfig, rebuild. Or use `idf.py menuconfig` for one-off changes.
+
+# Flash
+CONFIG_ESPTOOLPY_FLASHSIZE_16MB=y
+
+# Serial console on the native USB port (the one marked USB)
+CONFIG_ESP_CONSOLE_USB_SERIAL_JTAG=y
+
+# 8 MB PSRAM, usable through malloc() / new
+CONFIG_SPIRAM=y
+CONFIG_SPIRAM_MODE_OCT=y
+CONFIG_SPIRAM_USE_MALLOC=y
+
+# Run the CPU at full speed
+CONFIG_ESP_DEFAULT_CPU_FREQ_MHZ_240=y
