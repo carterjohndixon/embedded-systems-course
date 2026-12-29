@@ -8,13 +8,13 @@ Purpose: Measing the constraints of an ESP32-S3 (Making Embedded Systems, ch.1).
 build/week01_constraints.elf: ELF 32-bit LSB executable, Tensilica Xtensa, version 1 (SYSV), statically linked, with debug_info, not stripped
 ```
 
-This is the onboard process of the ESP32-S3
+This is the onboard processor of the ESP32-S3
 - `file` output for /usr/bin/ls:
 ```
 /usr/bin/ls: ELF 64-bit LSB pie executable, x86-64, version 1 (SYSV), dynamically linked, interpreter /lib64/ld-linux-x86-64.so.2, BuildID[sha1]=81b5d6f5a31252fcf5d81891d1cb248635833569, for GNU/Linux 3.2.0, stripped
 ```
 
-This is the process of my Laptop
+This is the processor of my Laptop
 - Running ```./build/week01_constraints.elf``` on my computer results in a format error. This is because the compiled code for the esp32 creates an executable that only the targeted process can understand. Using ```idf.py build``` compiles the code for the Xtensa LX7 CPU, not my x86-64 CPU
 
 ## Part B: Where things live
