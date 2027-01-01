@@ -13,6 +13,7 @@ an ESP32-S3, written in C++ with ESP-IDF, and a lab report.
 | # | Lab | Topic | Report |
 |---|-----|-------|--------|
 | 1 | [week01_constraints](week01_constraints/) | Cross-compiling, memory map, flash vs. RAM, stack overflow | [README](week01_constraints/README.md) |
+| 1B | [week01b_sensor_watchdog](week01b_sensor_watchdog/) | Hidden sensor failures: error checks, plausibility and stuck detection, recovery, ring buffer ([handout](labs/Lab01B_Sensor_Watchdog.pdf)) | [README](week01b_sensor_watchdog/README.md) |
 
 ## Slides
 

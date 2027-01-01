@@ -2,6 +2,9 @@
 # Run `idf.py build` once so build/compile_commands.json exists.
 CompileFlags:
   CompilationDatabase: build
+  # Don't let clang fall back to the laptop's /usr/include (x86 glibc headers)
+  Add:
+    - -nostdlibinc
   # GCC/Xtensa-only flags that clang doesn't understand
   Remove:
     - -mlongcalls

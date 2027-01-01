@@ -83,7 +83,7 @@ extern "C" void app_main() {
 
     // ---------------------------------------------
     // Part c:
-    printf("table at %p, tabe[0] = %d\n", (void*)table, table[0]);
+    printf("table at %p, table[0] = %d\n", (void*)table, table[0]);
     // ---------------------------------------------
     
     // ---------------------------------------------

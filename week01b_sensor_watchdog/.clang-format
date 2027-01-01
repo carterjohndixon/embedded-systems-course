@@ -1,0 +1,8 @@
+# clang-format style, used by clangd's formatter (<leader>fm in Neovim).
+# Applies to every C/C++ file in this project.
+BasedOnStyle: LLVM
+IndentWidth: 4          # 4 spaces per indent level
+TabWidth: 4
+UseTab: Never           # spaces, never tab characters
+ColumnLimit: 100        # wrap lines longer than 100 characters
+AccessModifierOffset: -4  # public:/private: line up with the class keyword
